@@ -7,4 +7,4 @@
 ---
 測試中...
 
-[page link](page1)
+[page1 link](page1)
