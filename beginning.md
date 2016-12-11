@@ -139,11 +139,9 @@ config.tex 中允許使用「@」字元，僅設定變數與 bool 值（{true}/{
 ## 加入套件及導言區
 
 如果你要用樣板沒載入的套件，可於下表位置載入
-1. macros_preamble.tex （共用導言檔）
-2. 各子檔導言區 ( \documentclass{} 與 \begin{document} 之間 )
-使用
 
 | 位置                     | 指令                   | 時機 |
+| ----------------------- | ----------------------- | --- |
 | macros_preamble.tex     | \RequirePackage{pkg}    | 多檔共用套件 |
 | main.tex 導言區          | \usepackage{pkg}       | 多檔共用套件，但套件須要載入於 hyperref 與 cleveref 兩套件之後。 |
 | 各子檔導言區             | \usepackage{pkg}        | 套件僅單檔使用 |
