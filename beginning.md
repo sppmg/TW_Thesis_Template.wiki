@@ -147,3 +147,63 @@ config.tex 中允許使用「@」字元，僅設定變數與 bool 值（{true}/{
 | 各子檔導言區             | \usepackage{pkg}        | 套件僅單檔使用 |
 
 (導言區： \documentclass{} 與 \begin{document} 之間 )
+
+## sppmg 工具解說 (sppmgTool.sty)
+我在寫作以及製作樣板過程中弄了幾個簡便的指令，因為他們可以獨立於此樣板運作（以及因須求時常更動），所以我分離出來成為單一套件。這裡說明各指令功能、用法，日後會併入教學。
+
+### 快速插入單圖
+
+完整語法如下
+```
+\fig[scalefactor][fig:label][!htb]{path}[caption][short caption]
+```
+各參數中，只有 {path} 是必要的（當然囉！），其餘可略。所以最簡單形式就是：
+```
+\fig{path}
+```
+但一串方括號[]僅能由後方開始省略。如下兩種用法：
+```
+\fig[scalefactor]{path}[caption]
+\fig[scalefactor][fig:label]{path}[caption]
+```
+如果要跳過中間的 labal ，僅設定圖的位置的話，請加上一個空括號。
+```
+\fig[scalefactor][][!htb]{path}
+```
+當 labal 省略或是空括號時，將自動設定為fig:filename.ext （就是檔名前加fig:啦）
+
+### 圓圈文字
+
+將文字外面加上圈圈
+```
+\circhar{c}
+```
+
+### 將文字放置本頁任意位置
+
+```
+\placetextbox{x(mm)}{y(mm)}{text}
+```
+原本是拿來做自動填單的。單位是 mm （{}內單純填數字，不可加單位）。 建議在調整位置時，在 \documentclass 選項加上 colorgrid，這樣會顯示一個彩色網格，便於對齊位置。
+
+### 調整文字大小、行距
+
+```
+\fs{fontsize}
+\fs{fontsize}[baselineskip]
+\fs{fontsize}[baselinestretch]
+```
+其實就是 \fs{fontsize}[baselineskip] 的精簡版。 使用後會影響其後的字體大小與行距。不過僅影響同區域的文字，表格、圖表說明或其他檔案均不受影響。
+
+當第二個參數小於第一個參數時，將改為設定行距倍數。因此以下兩者是等效的：
+```
+\fs{14}[25.2]
+\fs{14}[1.5]
+```
+25.2pt = 14pt * 1.2x * 1.5x （1 倍行高為 1.2倍字體高）
+
+### 顯示當前使用字體
+
+Debug 用。
+文章中插入 \showfont 就會插入一個表格顯示當前字體資訊。
+
