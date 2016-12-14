@@ -194,7 +194,7 @@ config.tex 中允許使用「@」字元，僅設定變數與 bool 值（{true}/{
 \fs{fontsize}[baselineskip]
 \fs{fontsize}[baselinestretch]
 ```
-其實就是 \fs{fontsize}[baselineskip] 的精簡版。 使用後會影響其後的字體大小與行距。不過僅影響同區域的文字，表格、圖表說明或其他檔案均不受影響。
+其實就是 \fontsize{fontsize}[baselineskip] 的精簡版。 使用後會影響其後的字體大小與行距。不過僅影響同區域的文字，表格、圖表說明或其他檔案均不受影響。
 
 當第二個參數小於第一個參數時，將改為設定行距倍數。因此以下兩者是等效的：
 ```
