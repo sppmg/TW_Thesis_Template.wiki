@@ -1,11 +1,7 @@
 # GitHub 遊客手冊
-這裡不教git ，是給不用git 的遊客看的，讓你知道如何下載 GitHub 上的專案。
+這裡不教 Git ，是給不用 Git 的遊客看的，讓你知道如何下載 GitHub 上的專案。
 
-= GitHub 遊客手冊
-
-這是給首次來 GitHub 的人看的，不教 Git 。
-
-== GitHub 是什麼？
+## GitHub 是什麼？
 
 GitHub 不同於 Google 雲端、Dropbox、Mega 這類網路空間。它的存在價值不僅止於網路儲存，更重要的是它提供了一個多人參與、開發專案的平台。
 （這裡所說的「專案」通常是程式碼，但事實上你可以用來管理任何數位資料。）
@@ -18,7 +14,7 @@ GitHub 基於 Git 這個版本控制軟體
 
 
 
-== Git 是什麼？
+## Git 是什麼？
 
 在介紹 Git 之前，讓我們想想，如果有個檔案（通常是程式碼）你要修改、新增內容，但又怕原來弄好的東西被破壞，你會如何做？
 
@@ -37,7 +33,7 @@ Git 有哪些好處？
 （說好不提 Git 的..... 這裡有我的 [Git introduction](http://www.slideshare.net/sppmg/git-introduction-70337188) 投影片，是以前 lab meeting 用的，各位有興趣可以看看。）
 
 
-== 如何下載？
+## 如何下載？
 
 首先你要記得 Git 是一個「版本控制系統」。所以你要先選擇進入到哪個分支。
 
@@ -56,7 +52,7 @@ Branch 子分頁中，另一個分頁是 Tags ，它可以標記任一個專案�
 
 選擇 Branch 或 Tags 後，頁面上的檔案也會隨之而改。接著看你是要瀏覽或是下載都可。
 
-=== 下載單一檔案
+### 下載單一檔案
 
 GitHub 不支援單檔下載，請在進入單檔的畫面後，點 Raw 按鈕
 
@@ -64,17 +60,17 @@ GitHub 不支援單檔下載，請在進入單檔的畫面後，點 Raw 按鈕
 
 你就可以直接連到那個檔案。之後按瀏覽器的儲存(或快速鍵Ctrl+s)另存到電腦中。
 
-=== 下載整個專案
+### 下載整個專案
 
 在最上層目錄中，右邊有綠色 Download or Clone 按鈕。
 
-! (github_download.png)
+[[github_download.png]]
 
-==== 瀏覽器
+#### 瀏覽器
 
 點 Download or Clone 子分頁的 "Download ZIP"
 
-==== Git
+#### Git
 
 由 Download or Clone 子分頁右上角選擇使用 HTTPS 或 SSH (可能要登入) ，之後用
 ```
