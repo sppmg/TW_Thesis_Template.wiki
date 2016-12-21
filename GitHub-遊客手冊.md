@@ -73,11 +73,10 @@ GitHub 不支援單檔下載，請在進入單檔的畫面後，點 Raw 按鈕
 
 #### Git
 
-由 Download or Clone 子分頁右上角選擇使用 HTTPS 或 SSH (可能要登入) ，之後用
+由 Download or Clone 子分頁右上角選擇使用 HTTPS 或 SSH (可能要登入) ，之後用 clone 複製
 ```
 git clone <url>
 ```
-複製
 
 （日後要用 ssh key 自動登入、push 的使用者記得選 ssh ，我當初搞好久，後來才發現是一直用 https 登入，難怪 ssh key 設定都沒用。）
 
