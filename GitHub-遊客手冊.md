@@ -47,7 +47,7 @@ develop 是最新進度、開發版，可能包含 bug 。 master 則是穩定�
 
 按下（ Code 分頁中）Branch: master 鈕後，你就可以看到跳出的子分頁有上述兩個分支。
 
-[[github_branch.png]
+[[github_branch.png]]
 
 Branch 子分頁中，另一個分頁是 Tags ，它可以標記任一個專案狀態，一般都拿來標記穩定版本。
 
