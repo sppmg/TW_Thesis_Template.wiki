@@ -5,20 +5,20 @@
 -------------------------
 ## Wiki 內容
 
-[GitHub 遊客手冊](github_visitor) - 給完全沒用過 GitHub 的「遊客」看的。
-
+[GitHub 遊客手冊](GitHub-遊客手冊) - 給完全沒用過 GitHub 的「遊客」看的。
+<!-- github_visitor -->
 ### LaTeX 樣板使用手冊
 以下是手冊的內容目錄
 
 0. [FAQ](FAQ)
-1. [無腦手冊](brainless)
+1. [無腦手冊](無腦手冊)
     - 建議的 LaTeX 編輯器
     - 建議的 TeX 發行版 - 包山包海 TeX 大補帖
     - 所須 LaTeX 編譯程式
     - 產生 PDF 檔 - 編譯流程
     - 寫作流程
     - 其他
-2. [初級手冊](beginning)
+2. [初級手冊](初級手冊)
     - 檔案列表及功用
     - 設定 config.tex
         - 變數名稱定義 zh/en
@@ -38,12 +38,19 @@
         - Windows 使用方法
     
 
-3. [進階手冊 - 青出於藍](advanced)
+3. [進階手冊 - 青出於藍](進階手冊)
     - cls 次序（套件次序
     - 修改cls設定
     - diff 工具
 
 4. 開發者手冊
+
+<!--
+英文版
+brainless
+beginning
+advanced
+-->
 
 <!-- 目前使用套件列表 -->
 
