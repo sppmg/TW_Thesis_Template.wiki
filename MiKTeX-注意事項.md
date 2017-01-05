@@ -1,6 +1,4 @@
-#  MiKTeX 注意事項 
-
-**MiKTeX 建議安裝於純英文路徑中，亦即你的 Windows 帳號也是英文（影響到user 套件安裝位置之路徑，疑似不可更改）**。否則套件管理程式會錯誤，無法新增、移除套件。並且 biber 亦無法處理 .bib 檔（BibTeX 未知）。
+**MiKTeX 建議安裝於純英文路徑中，亦即你的 Windows 帳號也是英文（影響到user 套件安裝位置之路徑，疑似不可更改）**。否則套件管理程式會錯誤，無法新增、移除套件。並且 biber 處理 .bib 檔過程中會異常終止（BibTeX 未知）。
 
 另由於 MiKTeX 預設套件相衝，請見下方，選擇你使用的文獻處理方案。
 
@@ -9,9 +7,13 @@
 安裝完 MiKTeX 後，原版本的 biber 執行後會出現以下錯誤（2017-01-04 擷取紀錄檔 *.blg）
 
 > INFO - This is Biber 2.6
+
 > INFO - Logfile is 'main.blg'
+
 > ........
+
 > Error: Found biblatex control file version 3.3, expected version 3.2.
+
 > This means that your biber (2.6) and biblatex (3.7) versions are incompatible.
 
 這是因為 BibLaTeX 預設版本為 3.7 ，biber 預設版本為 2.6 ，應更新到 2.7 以搭配 BibLaTeX 3.7。
@@ -22,6 +24,11 @@
 2. 開啟 miktex package manager(admin)
 3. 先移除 biber 套件再重新安裝，不可直接更新。biber 套件名稱為：miktex-bibtex-bin-* 或 miktex-bibtex-bin-x64-*
 4. (可能須要)以普通使用者的 miktex package manager （無admin版）再做一次。
+
+或是你可以考慮手動下載、更新（不推薦）。這部份我沒試過，所以只能請嘗試者自行研究。
+
+[MiKTeX 台灣映像站之套件下載處](http://ftp.yzu.edu.tw/CTAN/systems/win32/miktex/tm/packages/)
+搜尋 "miktex-biber-bin" 若你系統是64位元就載x64版本。解壓後拿去取代系統裡面的 biber。
 
 
 ## BibLaTeX + BibTeX
