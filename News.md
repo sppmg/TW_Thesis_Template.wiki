@@ -2,6 +2,7 @@
 
 ## (2017-02-13) 直書失效問題。
 在 Debian testing 上發現直書文字失效。所用之 TeX Live 版本及可能導致的 TeX 套件版本如下：
+
 1. TeX Live(debian) 2016.20170123-2
 2. fontspec 2017/01/02 v2.5c
 3. xeCJK 2017/01/02 v3.4.5
