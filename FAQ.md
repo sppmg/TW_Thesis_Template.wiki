@@ -60,3 +60,19 @@ Class 選項添加 oneside 即可。如下所示：
 會將所有頁面當右頁。左頁頁眉的章題直接省去不印。
 
 *注意！僅須修改當前編譯檔案即可，不須每個檔都改。*
+
+
+## 如何去除文獻的網址連結？
+自動抓取文獻資訊可能會包含網址資訊。若要簡單去除可以在導言區加上
+```
+\ExecuteBibliographyOptions{url=false}
+```
+(The url field of @online entries is always printed.)
+
+或是用顯示格式強制去除
+```
+\DeclareFieldFormat{url}{}
+```
+類似的選項如 ISBN 切換，請見 biblatex 手冊 3.1.2.2 Style-specific
+
+其餘資料可參考 http://tex.stackexchange.com/q/26318/111676 (含BiBTeX處理方法)
