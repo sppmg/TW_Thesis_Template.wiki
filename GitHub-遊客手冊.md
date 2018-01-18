@@ -55,15 +55,15 @@ Git 有哪些好處？
 - master
 - develop
 
-develop 是最新進度、開發版，可能包含 bug 。 master 則是穩定版。
+`develop` 是最新進度、開發版，可能包含 bug 。 `master` 則是穩定版。
 
-按下（ Code 分頁中）Branch: master 鈕後，你就可以看到跳出的子分頁有上述兩個分支。
+按下（ Code 分頁中）`Branch: master` 鈕後，你就可以看到跳出的子分頁有上述兩個分支。
 
 [[github_branch.png]]
 
-Branch 子分頁中，另一個分頁是 Tags ，它可以標記任一個專案狀態，一般都拿來標記穩定版本。
+Branch 子分頁中，另一個分頁是 `Tags` ，它可以標記任一個專案狀態，一般都拿來標記穩定版本。
 
-選擇 Branch 或 Tags 後，頁面上的檔案也會隨之而改。接著看你是要瀏覽或是下載都可。
+選擇 `Branch` 或 `Tags` 後，頁面上的檔案也會隨之而改。接著看你是要瀏覽或是下載都可。
 
 ### 下載單一檔案
 
@@ -75,17 +75,18 @@ GitHub 不支援單檔下載，請在進入單檔的畫面後，點 Raw 按鈕
 
 ### 下載整個專案
 
-在最上層目錄中，右邊有綠色 Download or Clone 按鈕。
+在最上層目錄中，右邊有綠色 `Download or Clone` 按鈕。
 
 [[github_download.png]]
 
 #### 瀏覽器
 
-點 Download or Clone 子分頁的 "Download ZIP"
+點 `Download or Clone` 子分頁的 `Download ZIP`
 
 #### Git
 
-由 Download or Clone 子分頁右上角選擇使用 HTTPS 或 SSH (可能要登入) ，之後用 clone 複製
+由 `Download or Clone` 子分頁右上角選擇使用 `HTTPS` 或 `SSH` (可能要登入) ，之後用 `clone` 複製
+
 ```
 git clone <url>
 ```
