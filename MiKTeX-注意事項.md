@@ -33,17 +33,19 @@
 
 ## BibLaTeX + BibTeX
 
-如果你沒有 Unicode 文獻須求，可以考慮用 BibTeX 當處理程式來避免上述問題（但純英文路徑問題未知是否發生）。請將 thesis_base.cls 中
-```
+如果你沒有 Unicode 文獻須求，可以考慮用 BibTeX 當處理程式來避免上述問題（但純英文路徑問題未知是否發生）。請將 `bibliography.tex` 中
+
+```tex
 \RequirePackage[backend=biber, ... ]{biblatex}
 ```
+
 更改為
-```
+
+```tex
 \RequirePackage[backend=bibtex, ... ]{biblatex}
 ```
-(位置在440行與442行，不確定改哪行的話請都修改)
 
 
 ## 純 BibTeX
 
-或是你可以考慮使用純 BibTeX ，請參考教學檔 BibTeX 章節對 main.tex 修改。（但純英文路徑問題未知是否發生）
+或是你可以考慮使用純 `BibTeX` ，請由 `config.tex` 設定 `\bibManType{1}` 使用 `BibTeX` 。`BibTeX` 用法可參考教學檔 `BibTeX` 章節。（純英文路徑問題未知是否發生）
